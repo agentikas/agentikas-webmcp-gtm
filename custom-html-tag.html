@@ -1,0 +1,22 @@
+<!--
+  Agentikas WebMCP — Custom HTML Tag for Google Tag Manager
+
+  Instructions:
+  1. In GTM, create a new Tag → Custom HTML
+  2. Paste this code
+  3. Change 'TU-BUSINESS-ID' to your Agentikas business ID
+  4. Change 'restaurant' to your vertical if different (retail, services)
+  5. Set trigger: DOM Ready → All Pages
+  6. Preview → verify console shows "[Agentikas] ✓ X tools registered"
+  7. Publish
+-->
+<script>
+  window.__agentikas_config = {
+    businessId: 'TU-BUSINESS-ID',
+    vertical: 'restaurant',
+    // platform: auto-detected (shopify, woocommerce, adobe, generic)
+    // tools: ['info', 'menu', 'availability', 'booking'],  // optional
+    // debug: true  // uncomment to see logs
+  };
+</script>
+<script src="https://cdn.agentikas.ai/webmcp.js" async></script>

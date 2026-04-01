@@ -1,0 +1,7 @@
+homepage: "https://agentikas.ai"
+documentation: "https://github.com/agentikas/agentikas-webmcp-sdk"
+versions:
+  # Add commit SHAs here when publishing new versions to the GTM Gallery.
+  # Example:
+  # - sha: abc123def456
+  #   changeNotes: "Initial release"
